@@ -6,8 +6,6 @@ A small, calm web page where you build your own flower one step at a time. Pick 
 
 Rose, Lily, Sunflower, Tulip, Lotus, Jasmine, Cherry blossom and Daisy. Each has its own petal shape, color gradient and veins, so you can tell them apart.
 
-![alt text](image.png)
-
 ## Features
 
 - Different petal shape and color for every flower
